@@ -52,24 +52,25 @@ const faqRegistrationCopyTo = `SSC 26 Batch-এর ক্ষেত্রে:
 const heroSubtitleCopyFrom =
   "দেশজুড়ে ক্লাস ৫, ক্লাস ৮-এ বৃত্তিপ্রাপ্ত এবং SSC 26-এ A+ প্রাপ্ত কৃতিদের নিয়ে বিশেষ সংবর্ধনা। ২০২৪ ও ২০২৫-এর ধারাবাহিকতায় এবার ২০২৬ সালে আবারও আসছি সারাজীবন মনে রাখার মতন কিছু মুহূর্ত নিয়ে।"
 const heroSubtitleCopyHtml =
-  'দেশজুড়ে ক্লাস ৫ ও ৮-এ বৃত্তিপ্রাপ্ত এবং SSC 26-এ A+ প্রাপ্ত কৃতী শিক্ষার্থীদের নিয়ে আবারও চলে আসলো টেন মিনিট স্কুলের বিশেষ সংবর্ধনা অনুষ্ঠান।<br class="framer-text"><br class="framer-text">২০২৪ ও ২০২৫-এর ধারাবাহিকতায় এবার ২০২৬ সালে আবারও আমরা নিয়ে আসছি সারাজীবন মনে রাখার মতন মুহূর্তপূর্ণ অনুষ্ঠান নিয়ে। রেজিস্ট্রেশন এর পরে সিলেক্টেড হলে তোমাকে কল বা SMS এর মাধ্যমে জানানো হবে!'
-const heroSubtitleCopyBundle = `দেশজুড়ে ক্লাস ৫ ও ৮-এ বৃত্তিপ্রাপ্ত এবং SSC 26-এ A+ প্রাপ্ত কৃতী শিক্ষার্থীদের নিয়ে আবারও চলে আসলো টেন মিনিট স্কুলের বিশেষ সংবর্ধনা অনুষ্ঠান।
-
-২০২৪ ও ২০২৫-এর ধারাবাহিকতায় এবার ২০২৬ সালে আবারও আমরা নিয়ে আসছি সারাজীবন মনে রাখার মতন মুহূর্তপূর্ণ অনুষ্ঠান নিয়ে। রেজিস্ট্রেশন এর পরে সিলেক্টেড হলে তোমাকে কল বা SMS এর মাধ্যমে জানানো হবে!`
+  "দেশজুড়ে ক্লাস ৬ থেকে ১০-এ বার্ষিক পরীক্ষায় মেধাক্রমে থাকা কৃতী শিক্ষার্থীদের নিয়ে আবারও চলে আসছে টেন মিনিট স্কুলের বিশেষ সংবর্ধনা অনুষ্ঠান।<br class=\"framer-text\"><br class=\"framer-text\">২০২৪, ২০২৫ ও ২০২৬ -এর ধারাবাহিকতায় এবার ২০২৭ সালে আবারও আমরা নিয়ে আসছি সারাজীবন মনে রাখার মতন মুহূর্তপূর্ণ অনুষ্ঠান নিয়ে। রেজিস্ট্রেশন শীঘ্রই শুরু হবে!"
+const heroSubtitleCopyBundle =
+  "দেশজুড়ে ক্লাস ৬ থেকে ১০-এ বার্ষিক পরীক্ষায় মেধাক্রমে থাকা কৃতী শিক্ষার্থীদের নিয়ে আবারও চলে আসছে টেন মিনিট স্কুলের বিশেষ সংবর্ধনা অনুষ্ঠান।\n\n২০২৪, ২০২৫ ও ২০২৬ -এর ধারাবাহিকতায় এবার ২০২৭ সালে আবারও আমরা নিয়ে আসছি সারাজীবন মনে রাখার মতন মুহূর্তপূর্ণ অনুষ্ঠান নিয়ে। রেজিস্ট্রেশন শীঘ্রই শুরু হবে!"
 const registrationDeadlineCopyFrom = "১০ই সেপ্টেম্বর"
 const registrationDeadlineCopyTo = "২৫শে সেপ্টেম্বর"
 const countdownTargetFrom = "2026-09-10T17:59:00.000Z"
 const countdownTargetTo = "2026-09-25T17:59:00.000Z"
 const heroDateCopyFrom = "তারিখঃ শীঘ্রই জানানো হবে"
-const heroDateCopyTo = "তারিখঃ ৯ অক্টোবর, ২০২৬"
+const heroDateCopyTo =
+  "তারিখঃ ২৩ জানুয়ারি, ২০২৭"
 const heroDateShortFrom = "শীঘ্রই জানানো হবে"
-const heroDateShortTo = "৯ অক্টোবর, ২০২৬"
+const heroDateShortTo =
+  "২৩ জানুয়ারি, ২০২৭"
 const heroVenueCopyFrom = "ভেন্যু: নির্বাচিতদের জানানো হবে"
 const heroVenueShortFrom = "নির্বাচিতদের জানানো হবে"
 const heroVenueHtml =
-  '<strong class="framer-text">শহীদ সোহরাওয়ার্দী ইনডোর স্টেডিয়াম</strong><br class="framer-text">ঢাকা ১২১৬, বাংলাদেশ।'
+  "শীঘ্রই জানানো হবে।"
 const heroVenueBundle =
-  "[d(`strong`,{children:`শহীদ সোহরাওয়ার্দী ইনডোর স্টেডিয়াম`}),d(`br`,{}),`ঢাকা ১২১৬, বাংলাদেশ।`]"
+  "`শীঘ্রই জানানো হবে।`"
 const whoForSectionOpen =
   '<section class="framer-1ssvkvo" data-framer-name="Who For - Section" id="who-for">'
 const activitySectionOpen =
@@ -110,24 +111,14 @@ const upcomingEventHtml = `<section class="framer-fs50vx ks-upcoming--v19" data-
         <div class="framer-167xlz" data-framer-name="Header Text">
           <div class="framer-1asjckd-container">${eventShaderCanvas("ssc", 300, 25)}</div>
           <div class="framer-1fwi94k" data-framer-name="Text">
-            <div class="framer-k1mhjj" data-framer-component-type="RichTextContainer"><h3 dir="auto" class="framer-text" style="--font-selector: RlM7QW50b24tcmVndWxhcg==; --framer-font-family: Anton, sans-serif; --framer-font-size: 30px; --framer-line-height: 1.3em; --framer-text-alignment: left; --framer-text-color: rgb(255, 255, 255); --framer-text-transform: uppercase;">GPA 5.00</h3></div>
-            <div class="framer-y14fyo" data-framer-component-type="RichTextContainer"><h2 dir="auto" class="framer-text" style="--font-selector: RlM7QW50b24tcmVndWxhcg==; --framer-font-family: Anton, sans-serif; --framer-font-size: 50px; --framer-text-alignment: left; --framer-text-color: rgb(255, 255, 255); --framer-text-transform: uppercase;">SSC 2026</h2></div>
+            <div class="framer-k1mhjj" data-framer-component-type="RichTextContainer"><h3 dir="auto" class="framer-text" style="--font-selector: R0Y7QW5layBCYW5nbGEtNzAw; --framer-font-family: &quot;Anek Bangla&quot;, sans-serif; --framer-font-size: 30px; --framer-font-weight: 700; --framer-line-height: 1.3em; --framer-text-alignment: left; --framer-text-color: rgb(255, 255, 255); --framer-text-transform: uppercase;">একাডেমিক টপার</h3></div>
+            <div class="framer-y14fyo" data-framer-component-type="RichTextContainer"><h2 dir="auto" class="framer-text" style="--font-selector: R0Y7QW5layBCYW5nbGEtODAw; --framer-font-family: &quot;Anek Bangla&quot;, sans-serif; --framer-font-size: 50px; --framer-font-weight: 800; --framer-line-height: 1.2em; --framer-text-alignment: left; --framer-text-color: rgb(255, 255, 255);">ক্লাস ৬-৮</h2></div>
           </div>
           <div class="framer-1kqq0e1" data-framer-name="Dashed Border"><div data-framer-background-image-wrapper="true" style="position: absolute; border-radius: inherit; inset: 0; background-image: url(&quot;${eventDashUrl}&quot;); background-repeat: repeat; background-position: left top; background-size: 311px;"></div></div>
           <div class="framer-tvprqq" data-framer-name="Left Cut"></div>
           <div class="framer-7g3vkh" data-framer-name="Right Cut"></div>
         </div>
         <div class="framer-1k1jbr2" data-framer-name="Text &amp; CTA">
-          <div class="framer-1qnc9a0" data-framer-name="Includes Text">
-            <div class="framer-1oghco0" data-framer-component-type="RichTextContainer"><p dir="auto" class="framer-text" style="--font-selector: SW50ZXItU2VtaUJvbGQ=; --framer-font-size: 14px; --framer-font-weight: 600; --framer-letter-spacing: -0.04em; --framer-line-height: 1em; --framer-text-alignment: left; --framer-text-color: rgb(255, 255, 255);">যে শিক্ষার্থীরা সিলেকশনে অগ্রাধিকার পাবে:</p></div>
-            <div class="framer-1n4n0zr" data-framer-name="Text">
-              <div class="framer-1jdlmn4" data-framer-name="Item 1"><div class="framer-s1YEx framer-q0y9vk"></div><div class="framer-j9z6qk" data-framer-component-type="RichTextContainer"><p dir="auto" class="framer-text" style="--font-selector: SW50ZXItTWVkaXVt; --framer-font-size: 14px; --framer-font-weight: 500; --framer-line-height: 1.5em; --framer-text-color: rgb(173, 173, 173);">HSC 28 Online Batch</p></div></div>
-              <div class="framer-i4xin8" data-framer-name="Item 2"><div class="framer-s1YEx framer-1jqyfn5"></div><div class="framer-12klrd5" data-framer-component-type="RichTextContainer"><p dir="auto" class="framer-text" style="--font-selector: SW50ZXItTWVkaXVt; --framer-font-size: 14px; --framer-font-weight: 500; --framer-line-height: 1.5em; --framer-text-color: rgb(173, 173, 173);">১০ম শ্রেণী অনলাইন ব্যাচ ২০২৫</p></div></div>
-              <div class="framer-10zra3y" data-framer-name="Item 2"><div class="framer-s1YEx framer-n149ft"></div><div class="framer-8wj1nu" data-framer-component-type="RichTextContainer"><p dir="auto" class="framer-text" style="--font-selector: SW50ZXItTWVkaXVt; --framer-font-size: 14px; --framer-font-weight: 500; --framer-line-height: 1.5em; --framer-text-color: rgb(173, 173, 173);">SSC 26 শেষ মুহূর্তের প্রস্তুতি কোর্স</p></div></div>
-              <div class="framer-i7m1rr" data-framer-name="Item 2"><div class="framer-s1YEx framer-11h10mq"></div><div class="framer-ayi8fi" data-framer-component-type="RichTextContainer"><p dir="auto" class="framer-text" style="--font-selector: SW50ZXItTWVkaXVt; --framer-font-size: 14px; --framer-font-weight: 500; --framer-line-height: 1.5em; --framer-text-color: rgb(173, 173, 173);">After SSC English Programme</p></div></div>
-              <div class="framer-ks5item" data-framer-name="Item 5"><div class="framer-s1YEx framer-ks5check"></div><div class="framer-ks5text" data-framer-component-type="RichTextContainer"><p dir="auto" class="framer-text" style="--font-selector: SW50ZXItTWVkaXVt; --framer-font-size: 14px; --framer-font-weight: 500; --framer-line-height: 1.5em; --framer-text-color: rgb(173, 173, 173);">HSC 28 Star Students | 10MS ফ্রি ফেসবুক গ্রুপের মেম্বার</p></div></div>
-            </div>
-          </div>
           <div class="framer-1x2kuon" data-framer-name="Left Cut"></div>
           <div class="framer-f8nz5e" data-framer-name="Right Cut"></div>
           <div class="framer-1pq30az-container">${eventCtaHtml(tallyUrl)}</div>
@@ -142,24 +133,14 @@ const upcomingEventHtml = `<section class="framer-fs50vx ks-upcoming--v19" data-
         <div class="framer-lobrrd" data-framer-name="Header Text">
           <div class="framer-1xcbk56-container">${eventShaderCanvas("vip", 300, 25)}</div>
           <div class="framer-hp1em7" data-framer-name="Text">
-            <div class="framer-6i2yxr" data-framer-component-type="RichTextContainer"><h3 dir="auto" class="framer-text" style="--font-selector: R0Y7QW5layBCYW5nbGEtNzAw; --framer-font-family: &quot;Anek Bangla&quot;, sans-serif; --framer-font-size: 30px; --framer-font-weight: 700; --framer-line-height: 1.3em; --framer-text-alignment: left; --framer-text-color: rgb(255, 255, 255); --framer-text-transform: uppercase;">বৃত্তিপ্রাপ্ত</h3></div>
-            <div class="framer-vfhi5f" data-framer-component-type="RichTextContainer"><h2 dir="auto" class="framer-text" style="--font-selector: RlM7QW50b24tcmVndWxhcg==; --framer-font-family: Anton, sans-serif; --framer-font-size: 50px; --framer-text-alignment: left; --framer-text-color: rgb(255, 255, 255); --framer-text-transform: uppercase;">Class 5 &amp; 8</h2></div>
+            <div class="framer-6i2yxr" data-framer-component-type="RichTextContainer"><h3 dir="auto" class="framer-text" style="--font-selector: R0Y7QW5layBCYW5nbGEtNzAw; --framer-font-family: &quot;Anek Bangla&quot;, sans-serif; --framer-font-size: 30px; --framer-font-weight: 700; --framer-line-height: 1.3em; --framer-text-alignment: left; --framer-text-color: rgb(255, 255, 255); --framer-text-transform: uppercase;">একাডেমিক টপার</h3></div>
+            <div class="framer-vfhi5f" data-framer-component-type="RichTextContainer"><h2 dir="auto" class="framer-text" style="--font-selector: R0Y7QW5layBCYW5nbGEtODAw; --framer-font-family: &quot;Anek Bangla&quot;, sans-serif; --framer-font-size: 50px; --framer-font-weight: 800; --framer-line-height: 1.2em; --framer-text-alignment: left; --framer-text-color: rgb(255, 255, 255);">ক্লাস ৯-১০</h2></div>
           </div>
           <div class="framer-48jnlu" data-framer-name="Dashed Border"><div data-framer-background-image-wrapper="true" style="position: absolute; border-radius: inherit; inset: 0; background-image: url(&quot;${eventDashUrl}&quot;); background-repeat: repeat; background-position: left top; background-size: 311px;"></div></div>
           <div class="framer-sf050h" data-framer-name="Left Cut"></div>
           <div class="framer-611rxr" data-framer-name="Right Cut"></div>
         </div>
         <div class="framer-qoggvv" data-framer-name="Text &amp; CTA">
-          <div class="framer-18afalt" data-framer-name="Includes Text">
-            <div class="framer-948026" data-framer-component-type="RichTextContainer"><p dir="auto" class="framer-text" style="--font-selector: SW50ZXItU2VtaUJvbGQ=; --framer-font-size: 14px; --framer-font-weight: 600; --framer-letter-spacing: -0.04em; --framer-line-height: 1em; --framer-text-alignment: left; --framer-text-color: rgb(255, 255, 255);">যে শিক্ষার্থীরা সিলেকশনে অগ্রাধিকার পাবে:</p></div>
-            <div class="framer-s2mlp8" data-framer-name="Text">
-              <div class="framer-1wmc4cz" data-framer-name="Item 3"><div class="framer-s1YEx framer-1c6ga9a"></div><div class="framer-okhchb" data-framer-component-type="RichTextContainer"><p dir="auto" class="framer-text" style="--font-selector: SW50ZXItTWVkaXVt; --framer-font-size: 14px; --framer-font-weight: 500; --framer-line-height: 1.5em; --framer-text-color: rgb(173, 173, 173);">Class 6 Online Batch 2026</p></div></div>
-              <div class="framer-2c7v86" data-framer-name="Item 4"><div class="framer-s1YEx framer-vqqsx"></div><div class="framer-1n4ok1w" data-framer-component-type="RichTextContainer"><p dir="auto" class="framer-text" style="--font-selector: SW50ZXItTWVkaXVt; --framer-font-size: 14px; --framer-font-weight: 500; --framer-line-height: 1.5em; --framer-text-color: rgb(173, 173, 173);">Class 9 Online Batch 2026</p></div></div>
-              <div class="framer-1v5o852" data-framer-name="Item 5"><div class="framer-s1YEx framer-1f1w09y"></div><div class="framer-61yh9r" data-framer-component-type="RichTextContainer"><p dir="auto" class="framer-text" style="--font-selector: SW50ZXItTWVkaXVt; --framer-font-size: 14px; --framer-font-weight: 500; --framer-line-height: 1.5em; --framer-text-color: rgb(173, 173, 173);">Class 6 Super Students | মেম্বার</p></div></div>
-              <div class="framer-fzj6hr" data-framer-name="Item 8"><div class="framer-s1YEx framer-4taub8"></div><div class="framer-zalu1j" data-framer-component-type="RichTextContainer"><p dir="auto" class="framer-text" style="--font-selector: SW50ZXItTWVkaXVt; --framer-font-size: 14px; --framer-font-weight: 500; --framer-line-height: 1.5em; --framer-text-color: rgb(173, 173, 173);">SSC 28 Super Students | মেম্বার</p></div></div>
-              <div class="framer-ks5vip" data-framer-name="Item 9"><div class="framer-s1YEx framer-ks5vipcheck"></div><div class="framer-ks5viptext" data-framer-component-type="RichTextContainer"><p dir="auto" class="framer-text" style="--font-selector: SW50ZXItTWVkaXVt; --framer-font-size: 14px; --framer-font-weight: 500; --framer-line-height: 1.5em; --framer-text-color: rgb(173, 173, 173);">Class 6-10 Super Students | 10MS ফ্রি ফেসবুক গ্রুপের মেম্বার</p></div></div>
-            </div>
-          </div>
           <div class="framer-1adk072" data-framer-name="Left Cut"></div>
           <div class="framer-eetxcn" data-framer-name="Right Cut"></div>
           <div class="framer-18n35ow-container">${eventCtaHtml(tallyUrlVip)}</div>
@@ -167,6 +148,28 @@ const upcomingEventHtml = `<section class="framer-fs50vx ks-upcoming--v19" data-
         <div class="framer-uzqjlk" data-framer-name="Barcode &amp; Text">
           <div class="framer-1rybq03" data-framer-name="Dashed Border"><div data-framer-background-image-wrapper="true" style="position: absolute; border-radius: inherit; inset: 0; background-image: url(&quot;${eventDashUrl}&quot;); background-repeat: repeat; background-position: left top; background-size: 311px;"></div></div>
           <div class="framer-1ixdcts">${eventSeatSvg.replace("framer-1rgsh1p", "framer-1gpc41f")}<div class="framer-1dnb5yu" data-framer-component-type="RichTextContainer"><h4 dir="auto" class="framer-text" style="--font-selector: R0Y7QW5layBCYW5nbGEtNTAw; --framer-font-family: &quot;Anek Bangla&quot;, sans-serif; --framer-font-weight: 500; --framer-letter-spacing: -0.02em; --framer-line-height: 1.5em; --framer-text-alignment: left; --framer-text-color: rgb(173, 173, 173);">আসনসংখ্যা: সীমিত</h4></div></div>
+        </div>
+      </div>
+      <div class="framer-1588qfo ks-card-grad" data-framer-name="Graduates Pricing">
+        <div class="framer-5rml7c" data-framer-name="Noise Gradient"><div data-framer-background-image-wrapper="true" style="position: absolute; border-radius: inherit; inset: 0; background-image: url(&quot;${eventNoiseUrl}&quot;); background-repeat: repeat; background-position: left top; background-size: 160px;"></div></div>
+        <div class="framer-167xlz" data-framer-name="Header Text">
+          <div class="framer-1asjckd-container">${eventShaderCanvas("grad", 300, 25)}</div>
+          <div class="framer-1fwi94k" data-framer-name="Text">
+            <div class="framer-k1mhjj" data-framer-component-type="RichTextContainer"><h3 dir="auto" class="framer-text" style="--font-selector: RlM7QW50b24tcmVndWxhcg==; --framer-font-family: Anton, sans-serif; --framer-font-size: 30px; --framer-line-height: 1.3em; --framer-text-alignment: left; --framer-text-color: rgb(255, 255, 255); --framer-text-transform: uppercase;">Graduates</h3></div>
+            <div class="framer-y14fyo" data-framer-component-type="RichTextContainer"><h2 dir="auto" class="framer-text" style="--font-selector: RlM7QW50b24tcmVndWxhcg==; --framer-font-family: Anton, sans-serif; --framer-font-size: 50px; --framer-text-alignment: left; --framer-text-color: rgb(255, 255, 255); --framer-text-transform: uppercase;">SEJ &amp; KE</h2></div>
+          </div>
+          <div class="framer-1kqq0e1" data-framer-name="Dashed Border"><div data-framer-background-image-wrapper="true" style="position: absolute; border-radius: inherit; inset: 0; background-image: url(&quot;${eventDashUrl}&quot;); background-repeat: repeat; background-position: left top; background-size: 311px;"></div></div>
+          <div class="framer-tvprqq" data-framer-name="Left Cut"></div>
+          <div class="framer-7g3vkh" data-framer-name="Right Cut"></div>
+        </div>
+        <div class="framer-1k1jbr2" data-framer-name="Text &amp; CTA">
+          <div class="framer-1x2kuon" data-framer-name="Left Cut"></div>
+          <div class="framer-f8nz5e" data-framer-name="Right Cut"></div>
+          <div class="framer-1pq30az-container">${eventCtaHtml(tallyUrl)}</div>
+        </div>
+        <div class="framer-1tg6xbq" data-framer-name="Barcode &amp; Text">
+          <div class="framer-obxqa" data-framer-name="Dashed Border"><div data-framer-background-image-wrapper="true" style="position: absolute; border-radius: inherit; inset: 0; background-image: url(&quot;${eventDashUrl}&quot;); background-repeat: repeat; background-position: left top; background-size: 311px;"></div></div>
+          <div class="framer-hk5q5a">${eventSeatSvg}<div class="framer-o897lv" data-framer-component-type="RichTextContainer"><h4 dir="auto" class="framer-text" style="--font-selector: R0Y7QW5layBCYW5nbGEtNTAw; --framer-font-family: &quot;Anek Bangla&quot;, sans-serif; --framer-font-weight: 500; --framer-letter-spacing: -0.02em; --framer-line-height: 1.5em; --framer-text-alignment: left; --framer-text-color: rgb(173, 173, 173);">আসনসংখ্যা: সীমিত</h4></div></div>
         </div>
       </div>
     </div>
@@ -475,7 +478,12 @@ html = replaceAll(
   "registration deadline copy",
 )
 html = replaceAll(html, heroDateCopyFrom, heroDateCopyTo, "hero date copy")
-html = replaceAll(html, heroDateShortFrom, heroDateShortTo, "hero date copy mobile")
+html = replaceAll(
+  html,
+  `class="framer-text">${heroDateShortFrom}</p>`,
+  `class="framer-text">${heroDateShortTo}</p>`,
+  "hero date copy mobile",
+)
 html = replaceAll(html, heroVenueCopyFrom, heroVenueHtml, "hero venue copy")
 html = replaceAll(html, heroVenueShortFrom, heroVenueHtml, "hero venue copy mobile")
 if (/<section[^>]*id="event"/.test(html)) {
@@ -504,6 +512,10 @@ const headFixes = `
     <!-- KS site fixes: keep this block when refreshing the Framer export. -->
     <style id="ks-site-fixes">
       html { scroll-behavior: smooth; }
+
+      /* Registration countdown (deadline text, timer, CTA): hidden until registration opens.
+         Delete this rule to show it again. */
+      .framer-2iAM9 .framer-xd7m8m { display: none !important; }
 
       /* Hero: keep Bengali title fully visible after removing SSC 2026 */
       .framer-2iAM9 .framer-1iuk30,
@@ -748,6 +760,16 @@ const headFixes = `
       #event .framer-1xcbk56-container [data-ks-shader="vip"] canvas {
         opacity: 1;
       }
+      /* Graduates card: gold shader band */
+      #event .ks-card-grad .framer-1asjckd-container {
+        box-shadow: rgba(0, 0, 0, 0.25) 0 3px 15px 2px, rgba(255, 176, 28, 0.45) 0 2px 50px, rgba(0, 0, 0, 0.25) 0 4px 8px;
+      }
+      #event .ks-card-grad .framer-1asjckd-container [data-framer-component-type="Shader"] {
+        background-image: url("${eventShaderVipFallback}");
+        filter: hue-rotate(40deg) saturate(1.2);
+      }
+      #event .ks-card-grad .framer-1asjckd-container [data-ks-webgl="1"] { filter: none; }
+      #event .ks-card-grad .framer-1asjckd-container [data-ks-shader="grad"] canvas { opacity: 1; }
       @keyframes ks-shader-drift {
         from { background-position: 8% 50%; }
         to { background-position: 92% 50%; }
@@ -992,7 +1014,7 @@ const headFixes = `
       #event .framer-CXbwz { width: 20px; height: 20px; display: block; }
       @media (min-width: 680px) and (max-width: 1199.98px) {
         #event { padding: 80px 50px; }
-        #event .framer-3g7cv5 { gap: 20px; }
+        #event .framer-3g7cv5 { gap: 20px; flex-wrap: wrap; }
       }
       @media (prefers-reduced-motion: reduce) {
         #event [data-ks-shader] { animation: none !important; }
@@ -1257,7 +1279,7 @@ const runtimeFixes = `
   var TALLY_URL_VIP = "${tallyUrlVip}";
   var EVENT_HASH = "#event";
   var COUNTDOWN_END = Date.parse("${countdownTargetTo}");
-  var CLOSED_CTA_COPY = "রেজিস্ট্রেশন শেষ";
+  var CLOSED_CTA_COPY = "রেজিস্ট্রেশন শুরু হয়নি";
   var OPEN_CTA_COPIES = ["এখনই রেজিস্ট্রেশন করো", "এখনিই রেজিস্ট্রেশন করো", "রেজিস্ট্রেশন করো"];
   var isLocalDev = /^(localhost|127\\.0\\.0\\.1|\\[::1\\])$/.test(window.location.hostname);
   var registrationCloseTimer = null;
@@ -1391,7 +1413,7 @@ const runtimeFixes = `
   }
 
 function paintOfficialCtaShaders(root) {
-    var canvases = root.querySelectorAll('[data-ks-shader="btn"] canvas, [data-ks-shader="ssc"] canvas, [data-ks-shader="vip"] canvas');
+    var canvases = root.querySelectorAll('[data-ks-shader="btn"] canvas, [data-ks-shader="ssc"] canvas, [data-ks-shader="vip"] canvas, [data-ks-shader="grad"] canvas');
     if (!canvases.length) return false;
     var vertSrc = "#version 300 es\\nprecision highp float;\\nin vec2 a_position;\\nout vec2 v_uv;\\nvoid main() {\\n  v_uv = a_position * 0.5 + 0.5;\\n  gl_Position = vec4(a_position, 0.0, 1.0);\\n}";
     var fragSrc = "#version 300 es\\nprecision highp float;\\n\\nin vec2 v_uv;\\nout vec4 fragColor;\\n\\n#define NUM_COLORS 8\\n\\nuniform vec4 u_colors[NUM_COLORS];\\nuniform int u_colors_length;\\nuniform float u_seed;\\nuniform float u_speed;\\nuniform float u_loop;\\nuniform float u_scale;\\nuniform float u_turbAmp;\\nuniform float u_turbFreq;\\nuniform float u_turbIter;\\nuniform float u_waveFreq;\\nuniform float u_distBias;\\nuniform float u_jellify;\\nuniform float u_ditherMode;\\nuniform float u_dither;\\nuniform float u_exposure;\\nuniform float u_contrast;\\nuniform float u_saturation;\\nuniform float u_designAspect;\\n\\nuniform float u_time;\\nuniform vec2 u_resolution;\\nuniform float u_deltaTime;\\nuniform float u_pixelRatio;\\nuniform vec4 u_mousePosition;\\nuniform float u_mousePointerDown;\\nuniform float u_mouseHover;\\n\\nconst float GOLDEN_ANGLE = 2.3999632;\\nconst float TAU = 6.28318530;\\n\\nuvec3 hash3(uvec3 v) {\\n    v = v * 1664525u + 1013904223u;\\n    v.x += v.y * v.z;\\n    v.y += v.z * v.x;\\n    v.z += v.x * v.y;\\n    v ^= v >> 16u;\\n    v.x += v.y * v.z;\\n    v.y += v.z * v.x;\\n    v.z += v.x * v.y;\\n    return v;\\n}\\n\\nvec3 seedRandom(float seedVal) {\\n    uvec3 s = uvec3(\\n        floatBitsToUint(seedVal),\\n        floatBitsToUint(seedVal * 1.5 + 7.31),\\n        floatBitsToUint(seedVal * 2.7 + 13.37)\\n    );\\n    s = hash3(s);\\n    return vec3(s) / float(0xFFFFFFFFu);\\n}\\n\\nvec3 toLinear(vec3 c) { return pow(c, vec3(2.2)); }\\nvec3 toSrgb(vec3 c) { return pow(clamp(c, 0.0, 1.0), vec3(0.4545)); }\\n\\nvec3 linearToOklab(vec3 c) {\\n    float l = 0.4122214708 * c.r + 0.5363325363 * c.g + 0.0514459929 * c.b;\\n    float m = 0.2119034982 * c.r + 0.6806995451 * c.g + 0.1073969566 * c.b;\\n    float s = 0.0883024619 * c.r + 0.2817188376 * c.g + 0.6299787005 * c.b;\\n    l = pow(max(l, 0.0), 1.0/3.0);\\n    m = pow(max(m, 0.0), 1.0/3.0);\\n    s = pow(max(s, 0.0), 1.0/3.0);\\n    return vec3(\\n        0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s,\\n        1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s,\\n        0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s\\n    );\\n}\\n\\nvec3 oklabToLinear(vec3 c) {\\n    float l = c.x + 0.3963377774 * c.y + 0.2158037573 * c.z;\\n    float m = c.x - 0.1055613458 * c.y - 0.0638541728 * c.z;\\n    float s = c.x - 0.0894841775 * c.y - 1.2914855480 * c.z;\\n    l = l * l * l;\\n    m = m * m * m;\\n    s = s * s * s;\\n    return vec3(\\n        +4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s,\\n        -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s,\\n        -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s\\n    );\\n}\\n\\nvec3 oklabToLch(vec3 lab) { return vec3(lab.x, length(lab.yz), atan(lab.z, lab.y)); }\\nvec3 lchToOklab(vec3 lch) { return vec3(lch.x, lch.y * cos(lch.z), lch.y * sin(lch.z)); }\\n\\nvec3 mixLch(vec3 lab0, vec3 lab1, float t) {\\n    vec3 lch0 = oklabToLch(lab0);\\n    vec3 lch1 = oklabToLch(lab1);\\n    if (lch0.y < 0.05) lch0.z = lch1.z;\\n    if (lch1.y < 0.05) lch1.z = lch0.z;\\n    float dh = lch1.z - lch0.z;\\n    if (dh > 3.14159265) dh -= 6.28318530;\\n    if (dh < -3.14159265) dh += 6.28318530;\\n    return lchToOklab(vec3(mix(lch0.x, lch1.x, t), mix(lch0.y, lch1.y, t), lch0.z + dh * t));\\n}\\n\\nvec3 getColor(int idx) {\\n    if (u_colors_length < 1) return vec3(0.0);\\n    int safeIdx = clamp(idx, 0, u_colors_length - 1);\\n    return u_colors[safeIdx].rgb;\\n}\\n\\nvec3 paletteN(float t, int count) {\\n    if (count < 1) return vec3(0.0);\\n    if (count < 2) return toLinear(getColor(0));\\n    float segmentSize = 1.0 / float(count - 1);\\n    t = clamp(t, 0.0, 1.0);\\n    int idx = min(int(floor(t / segmentSize)), count - 2);\\n    float localT = clamp((t - float(idx) * segmentSize) / segmentSize, 0.0, 1.0);\\n    vec3 lab0 = linearToOklab(toLinear(getColor(idx)));\\n    vec3 lab1 = linearToOklab(toLinear(getColor(idx + 1)));\\n    return oklabToLinear(mixLch(lab0, lab1, localT));\\n}\\n\\nfloat IGN(vec2 uv) { return fract(52.9829189 * fract(dot(uv, vec2(0.06711056, 0.00583715)))); }\\nfloat quickNoise(vec2 I) { return fract(sin(dot(I, vec2(12.9898, 78.233))) * 43758.5453); }\\nfloat getDither(vec2 I, float mode) {\\n    if (mode < 0.5) return 0.5;\\n    if (mode < 1.5) return IGN(I);\\n    return quickNoise(I);\\n}\\n\\nvec3 softGamutMap(vec3 linearRgb) {\\n    float maxC = max(linearRgb.r, max(linearRgb.g, linearRgb.b));\\n    float minC = min(linearRgb.r, min(linearRgb.g, linearRgb.b));\\n    if (minC >= 0.0 && maxC <= 1.0) return linearRgb;\\n    vec3 lab = linearToOklab(max(linearRgb, 0.0));\\n    float L = clamp(lab.x, 0.0, 1.0);\\n    float C = length(lab.yz);\\n    float h = atan(lab.z, lab.y);\\n    float maxChroma = 0.4 * (1.0 - pow(abs(2.0 * L - 1.0), 2.0));\\n    if (C > maxChroma * 0.7) {\\n        float knee = maxChroma * 0.7;\\n        C = knee + (maxChroma - knee) * tanh((C - knee) / (maxChroma - knee + 0.001));\\n    }\\n    return clamp(oklabToLinear(vec3(L, C * cos(h), C * sin(h))), 0.0, 1.0);\\n}\\n\\nvec3 applyContrastSaturation(vec3 linearRgb, float contrast, float saturation) {\\n    vec3 lab = linearToOklab(linearRgb);\\n    float C = length(lab.yz);\\n    float h = atan(lab.z, lab.y);\\n    lab.x = clamp((lab.x - 0.5) * contrast + 0.5, 0.0, 1.0);\\n    C *= saturation;\\n    lab.y = C * cos(h);\\n    lab.z = C * sin(h);\\n    return oklabToLinear(lab);\\n}\\n\\nvoid main() {\\n    vec2 fragCoord = v_uv * u_resolution;\\n    vec2 r = u_resolution;\\n    vec2 p = (fragCoord * 2.0 - r) / r.y;\\n    p.x *= u_designAspect * r.y / max(r.x, 1.0);\\n    int colorCount = u_colors_length;\\n    if (colorCount < 1) {\\n        fragColor = vec4(0.0, 0.0, 0.0, 1.0);\\n        return;\\n    }\\n    float t = u_time * 0.3;\\n    float looping = step(0.5, u_loop);\\n    float phase = TAU * u_time / max(u_loop, 0.01);\\n    float radius = u_loop * u_speed * 0.3 / TAU;\\n    float tA = sin(phase) * radius;\\n    float tB = (1.0 - cos(phase)) * radius;\\n    vec3 seedOffset = seedRandom(u_seed);\\n    vec3 seedOffset2 = seedRandom(u_seed + 100.0);\\n    float seedAngle = u_seed * GOLDEN_ANGLE;\\n    vec2 seedPhase = (seedOffset2.xy - 0.5) * TAU;\\n    float cs = cos(seedAngle);\\n    float sn = sin(seedAngle);\\n    p = mat2(cs, -sn, sn, cs) * p;\\n    float dither = getDither(floor(fragCoord / u_pixelRatio), u_ditherMode);\\n    float totalVal = 0.0;\\n    float totalWeight = 0.0;\\n    int turbIter = int(u_turbIter);\\n    float freq = 1.0 / max(u_turbFreq, 0.01);\\n    for (float i = 0.0; i < 4.0; i++) {\\n        float eph = i / 4.0;\\n        vec2 q = p * u_scale;\\n        float sq = eph * eph;\\n        if (u_jellify > 0.5) {\\n            q.yx *= mix(1.0, 0.5, 1.0 - exp(-sq));\\n        }\\n        float a = seedPhase.x;\\n        float d = seedPhase.y;\\n        for (int j = 2; j < 13; j++) {\\n            if (j >= turbIter) break;\\n            float fj = float(j);\\n            float t1 = mix(t * u_speed, tA, looping);\\n            float t2 = mix(t * u_speed, tB, looping);\\n            q += u_turbAmp * sin(q.yx / freq * fj + t1 + vec2(a, d) + seedOffset.xy * fj) / fj;\\n            a += cos(fj + d * 1.2 + q.x * 2.0 - t1 + seedOffset2.z + t2 * 0.3 * looping);\\n            d += sin(fj * q.y + a + seedOffset.z + t1 + seedOffset2.y + t2 * 0.3 * looping);\\n        }\\n        float v = 0.5 + 0.5 * sin(length(q.yx + vec2(a, d) * 0.2) * u_waveFreq + i * i + seedOffset.x);\\n        float weight = smoothstep(0.0, 0.5, eph) * smoothstep(1.0, 0.5, eph);\\n        totalVal += v * weight;\\n        totalWeight += weight;\\n    }\\n    float val = totalVal / totalWeight;\\n    val = clamp((val - 0.3) / 0.4, 0.0, 1.0);\\n    val = pow(val, exp(-u_distBias));\\n    val = clamp(val + (dither - 0.5) * u_dither, 0.0, 1.0);\\n    vec3 col = paletteN(val, colorCount);\\n    col *= u_exposure;\\n    col = applyContrastSaturation(col, u_contrast, u_saturation);\\n    col = softGamutMap(col);\\n    col = toSrgb(col);\\n    fragColor = vec4(col, 1.0);\\n}";
@@ -1436,8 +1458,10 @@ function paintOfficialCtaShaders(root) {
         ? [13, 43, 214, 255, 0, 0, 0, 255]
         : kind === "vip"
           ? [17, 0, 26, 255, 66, 2, 2, 255, 199, 0, 0, 255]
-          : [18, 2, 2, 255, 46, 5, 5, 255, 163, 13, 13, 255, 230, 53, 53, 255];
-      var colorCount = kind === "ssc" ? 2 : kind === "vip" ? 3 : 4;
+          : kind === "grad"
+            ? [20, 10, 0, 255, 110, 62, 0, 255, 235, 168, 28, 255]
+            : [18, 2, 2, 255, 46, 5, 5, 255, 163, 13, 13, 255, 230, 53, 53, 255];
+      var colorCount = kind === "ssc" ? 2 : kind === "vip" || kind === "grad" ? 3 : 4;
       var colors = new Float32Array(32);
       for (var i = 0; i < colorCount; i++) {
         colors[i * 4] = palette[i * 4] / 255;
@@ -1450,7 +1474,7 @@ function paintOfficialCtaShaders(root) {
       gl.uniform1f(loc.u_seed, kind === "btn" ? 32 : 355);
       gl.uniform1f(loc.u_speed, kind === "btn" ? 1.6 : 2);
       gl.uniform1f(loc.u_loop, 0);
-      gl.uniform1f(loc.u_scale, kind === "ssc" ? 0.3 : kind === "vip" ? 0.29 : 0.4);
+      gl.uniform1f(loc.u_scale, kind === "ssc" ? 0.3 : kind === "vip" || kind === "grad" ? 0.29 : 0.4);
       gl.uniform1f(loc.u_turbAmp, 0.6);
       gl.uniform1f(loc.u_turbFreq, 0.1);
       gl.uniform1f(loc.u_turbIter, kind === "btn" ? 4 : 7);
@@ -1555,6 +1579,7 @@ function paintOfficialCtaShaders(root) {
       if (kind === "btn") return;
       if (kind === "ssc") return;
       if (kind === "vip") return;
+      if (kind === "grad") return;
       var spec = specs[kind];
       if (!spec) return;
       var ctx = canvas.getContext("2d", { alpha: true });
@@ -2037,7 +2062,12 @@ pageBundle = replaceAll(
   "registration countdown target date",
 )
 pageBundle = replaceAll(pageBundle, heroDateCopyFrom, heroDateCopyTo, "hero date copy")
-pageBundle = replaceAll(pageBundle, heroDateShortFrom, heroDateShortTo, "hero date copy mobile")
+pageBundle = replaceAll(
+  pageBundle,
+  `children:\`${heroDateShortFrom}\``,
+  `children:\`${heroDateShortTo}\``,
+  "hero date copy mobile",
+)
 pageBundle = replaceAll(
   pageBundle,
   `children:\`${heroVenueCopyFrom}\``,
